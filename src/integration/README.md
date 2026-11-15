@@ -1,6 +1,10 @@
 # Forge dedicated server testleri
 
-JDK 17 ile proje kökünde `./gradlew build integrationJar` çalıştırın. Ayrı bir Forge **1.20.1-47.4.28** test kurulumunun `mods/` dizinine Documents dağıtım JAR’ını, `build/integration/historical-documents-tests-0.3.0.jar` test paketini, Core 0.2.0 ve OPAC 0.33.0 dağıtım JAR’larını koyun. Test paketi yalnızca geçici test dünyaları içindir. Test kurulumu için Minecraft EULA koşullarını tamamlayın.
+JDK 17 ile proje kökünde `./gradlew build integrationJar` çalıştırın. Ayrı bir Forge **1.20.1-47.4.28** test kurulumunun `mods/` dizinine Documents dağıtım JAR’ını, `build/integration/historical-documents-tests-0.3.1.jar` test paketini, Core 0.6.0 ve OPAC 0.33.0 dağıtım JAR’larını koyun. Test paketi yalnızca geçici test dünyaları içindir. Test kurulumu için Minecraft EULA koşullarını tamamlayın.
+
+## 0.3.1 Core uyumluluk testi
+
+Core 0.6.0, OPAC 0.33.0, Documents 0.3.1 ve Forge 47.4.28 ile ayrı bir test dünyasında `PASS setup` ve aynı dünya yeniden açıldığında `PASS restart` alındı. Belge oluşturma, imzalama, makam değişimi, sahtecilik ve diskten doğrulama kontrolleri çalıştırıldı. Bu güncellemede iki istemcili Linotype baskı testi yeniden çalıştırılmadı.
 
 ## 0.3.0 baskı testi
 
@@ -55,7 +59,7 @@ Proje kökünde iki terminalden çalıştırın.
 
 ## Zorunlu bağımlılık
 
-Ayrı bir Forge test kurulumunda yalnız Documents dağıtım JAR’ı ile başlatın. Başarı ölçütü Forge’un yüklemeyi durdurması ve bağımlılık hatasında `historical_documents` için `historical_nations` sürüm 0.2.0 gerektiğini ve mevcut sürümün `[MISSING]` olduğunu bildirmesidir.
+Ayrı bir Forge test kurulumunda yalnız Documents dağıtım JAR’ı ile başlatın. Başarı ölçütü Forge’un yüklemeyi durdurması ve bağımlılık hatasında `historical_documents` için `historical_nations` asgari sürüm 0.6.0 gerektiğini ve mevcut sürümün `[MISSING]` olduğunu bildirmesidir.
 
 ## 0.2.0 geçiş ve diplomatik imza testleri
 

@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 0.3.1
+
+- Historical Nations Core için asgari sürüm 0.6.0 olarak güncellendi. Derleme ve test istemcileri Core 0.6.0 kullanır.
+
 ## 0.3.0
 
 - Historical Linotype 1.2.0 makinesiyle normal ve tasdikli belge sureti basılabilir.

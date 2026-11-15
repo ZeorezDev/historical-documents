@@ -1,4 +1,4 @@
-# Historical Documents 0.3.0
+# Historical Documents 0.3.1
 
 Minecraft Java Edition 1.20.1 için Türkçe ve İngilizce belge modu. Belediye ve devlet imzaları Historical Nations Core’un güncel yetkilerine bağlıdır. Oyuncu elindeki bir evrakın içeriğini bağımsız dünya arşivinden doğrulayabilir.
 
@@ -8,8 +8,8 @@ Java 17 ve Minecraft Forge **47.4.28** ile hem sunucunun hem de oyuncuların `mo
 
 | Mod | JAR |
 | --- | --- |
-| Historical Documents | `historical-documents-0.3.0.jar` |
-| Historical Nations Core | `historical_nations-0.2.0.jar` |
+| Historical Documents | `historical-documents-0.3.1.jar` |
+| Historical Nations Core | `historical_nations-0.6.0.jar` |
 | Open Parties and Claims | `open-parties-and-claims-forge-1.20.1-0.33.0.jar` |
 
 Baskı için hem sunucuya hem istemcilere Historical Linotype 1.2.0 (`historicallinotype-1.2.0.jar`) kurun. Temel belge özellikleri Linotype olmadan da çalışır.
@@ -49,12 +49,12 @@ Overworld’ün `data/historical_documents.dat` dosyasında sürümlü bir `Save
 
 Linotype 1.2.0 projesini Java 17 ile derleyin. Documents varsayılan olarak `../Historical Linotype/build/libs/historicallinotype-1.2.0.jar` dosyasını kullanır. Başka bir konum için `-PlinotypeJar=<JAR yolu>` verin.
 
-JDK 17 ile `JAVA_HOME` ayarlayın. Gerçek Core v0.2.0 JAR’ını `libs/historical_nations-0.2.0.jar` konumuna koyun. Kardeş `../historicalnationscore/build/libs/` dizini de otomatik bulunur. Başka bir konum için `-PcoreJar="D:/örnek/historical_nations-0.2.0.jar"` kullanabilirsiniz.
+JDK 17 ile `JAVA_HOME` ayarlayın. Gerçek Core v0.6.0 JAR’ını `libs/historical_nations-0.6.0.jar` konumuna koyun. Kardeş `../historicalnationscore/build/libs/` dizini de otomatik bulunur. Başka bir konum için `-PcoreJar="D:/örnek/historical_nations-0.6.0.jar"` kullanabilirsiniz.
 
 ```powershell
 .\gradlew.bat build
 ```
 
-Linux ve macOS’ta `./gradlew build` kullanın. Dağıtım dosyası `build/libs/historical-documents-0.3.0.jar` olur. Entegrasyon testleri ayrı bir JAR kullanır.
+Linux ve macOS’ta `./gradlew build` kullanın. Dağıtım dosyası `build/libs/historical-documents-0.3.1.jar` olur. Entegrasyon testleri ayrı bir JAR kullanır.
 
 [Entegrasyon testleri](src/integration/README.md) · [Historical Nations Core API](https://github.com/ZeorezDev/historicalnationscore/blob/main/src/main/java/dev/zeorez/historicalnations/api/HistoricalNationsApi.java) · [Forge 1.20.1 SavedData](https://docs.minecraftforge.net/en/1.20.1/datastorage/saveddata/)

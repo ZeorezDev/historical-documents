@@ -4,15 +4,15 @@ plugins {
 }
 
 group = 'dev.zeorez.historicaldocuments'
-version = '0.3.0'
+version = '0.3.1'
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
-def coreFilename = 'historical_nations-0.2.0.jar'
+def coreFilename = 'historical_nations-0.6.0.jar'
 def coreJar = file(findProperty('coreJar') ?: "libs/${coreFilename}")
 if (!coreJar.isFile() && !hasProperty('coreJar')) {
     coreJar = file("../historicalnationscore/build/libs/${coreFilename}")
 }
-if (!coreJar.isFile()) throw new GradleException("Historical Nations Core v0.2.0 required. Supply -PcoreJar=<path to ${coreFilename}>")
+if (!coreJar.isFile()) throw new GradleException("Historical Nations Core v0.6.0 required. Supply -PcoreJar=<path to ${coreFilename}>")
 
 sourceSets {
     integration {
@@ -37,7 +37,7 @@ if (testClient) {
     }
     dependencies {
         if (project.hasProperty('printingTest')) runtimeOnly fg.deobf('local:historicallinotype:1.2.0')
-        runtimeOnly fg.deobf('local:historical_nations:0.2.0')
+        runtimeOnly fg.deobf('local:historical_nations:0.6.0')
         runtimeOnly 'xaero.pac:open-parties-and-claims-forge-1.20.1:0.33.0:dev'
     }
     minecraft.runs {
